@@ -1,0 +1,28 @@
+pkgbase = cros-dbus-client-headers
+	pkgdesc = Generated ChromiumOS D-Bus client proxy/mock headers and pkg-config metadata
+	pkgver = 0.0.1
+	pkgrel = 1
+	url = https://chromium.googlesource.com/chromiumos/platform2
+	arch = any
+	license = BSD-3-Clause
+	makedepends = cros-dbus-bindings
+	makedepends = git
+	depends = cros-libchrome
+	depends = cros-system-api
+	depends = dbus
+	optdepends = cros-libbrillo: brillo headers needed at compile time when consuming the generated proxies
+	provides = libdebugd-client
+	provides = libsession_manager-client
+	provides = libpower_manager-client
+	provides = libshill-dbus-client
+	provides = libshill-client
+	provides = libpatchpanel-client
+	provides = libtpm_manager-client
+	provides = libml-client
+	options = !lto
+	source = platform2::git+https://chromium.googlesource.com/chromiumos/platform2.git#branch=main
+	source = LICENSE
+	sha256sums = SKIP
+	sha256sums = d20e000b94db73939f262badd4994a6451c7f61ddd192e13c90f48399af2c9c6
+
+pkgname = cros-dbus-client-headers
